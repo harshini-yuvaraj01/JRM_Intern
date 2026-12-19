@@ -1,0 +1,97 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9edf5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Calculator box */
+.calculator {
+    background-color: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.calculator h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Display screen */
+#display {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f0f2f7;
+    text-align: right;
+    font-size: 28px;
+    color: #222;
+}
+
+/* Button layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Buttons */
+.buttons button {
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e9edf5;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #cdd5e5;
+}
+
+/* Clear button */
+.buttons .clear {
+    background-color: #ff7777;
+    color: white;
+}
+
+.buttons .clear:hover {
+    background-color: #e74c3c;
+}
+
+/* Equal button */
+.buttons .equal {
+    background-color: #3478f6;
+    color: white;
+    grid-row: span 2;
+    height: 120px;
+}
+
+.buttons .equal:hover {
+    background-color: #185acb;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+        padding: 18px;
+    }
+}

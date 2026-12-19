@@ -1,0 +1,854 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portfolio of Harshini Y - Computer Science student, aspiring Full Stack Developer and technology enthusiast.">
+
+    <meta name="author" content="Harshini Y">
+
+    <title>Harshini Y | Portfolio</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Harshini<span> Y</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link nav-contact">Contact</a></li>
+            </ul>
+
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="hero-greeting">Hello, I'm</p>
+
+                    <h1>
+                        Harshini <span>Y</span>
+                    </h1>
+
+                    <h2>
+                        Aspiring Full Stack Developer
+                    </h2>
+
+                    <p class="hero-description">
+                        A Computer Science student passionate about building
+                        meaningful digital experiences, exploring new
+                        technologies, and turning ideas into reality.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="resume.pdf"
+                            class="btn btn-resume"
+                            download="Harshini_Y_Resume.pdf">
+
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                width="18" height="18"
+                                viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+
+                            </svg>
+
+                            Download Resume
+                        </a>
+
+                    </div>
+
+                    <!-- Hero Social Links -->
+
+                    <div class="social-links">
+
+                        <a href="https://github.com/harshini-yuvaraj01"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            GitHub
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/harshini-yuvaraj-1a13a636b/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            LinkedIn
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image">
+
+                    <div class="avatar-wrapper">
+
+                        <img
+                            src="assets/images/profile.jpg"
+                            alt="Portrait of Harshini Y"
+                            class="profile-image"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                        <div class="avatar-fallback">
+                            HY
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+                        <span>✦</span> Always Learning
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Get To Know Me</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text glass-card">
+
+                        <p>
+                            I'm Harshini Y, a Computer Science and Engineering
+                            student specializing in Artificial Intelligence
+                            and Machine Learning at St. Joseph's Institute of
+                            Technology, Chennai.
+                        </p>
+
+                        <p>
+                            I'm interested in full stack development,
+                            problem-solving, and building practical solutions
+                            that address real-world challenges.
+                        </p>
+
+                        <p>
+                            I enjoy learning by doing, collaborating with
+                            people, participating in technical events, and
+                            continuously improving my skills.
+                        </p>
+
+                    </div>
+
+                    <div class="about-highlights">
+
+                        <div class="highlight-card glass-card">
+                            <h3>9.06</h3>
+                            <p>First Year CGPA</p>
+                        </div>
+
+                        <div class="highlight-card glass-card">
+                            <h3>CSE</h3>
+                            <p>AI & ML Specialization</p>
+                        </div>
+
+                        <div class="highlight-card glass-card">
+                            <h3>2029</h3>
+                            <p>Expected Graduation</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION SECTION ================= -->
+
+        <section class="education section" id="education">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">My Academic Journey</p>
+                    <h2>My <span>Education</span></h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item glass-card">
+
+                        <span class="timeline-date">2025 – 2029</span>
+
+                        <h3>B.E. Computer Science and Engineering</h3>
+
+                        <h4>Artificial Intelligence and Machine Learning</h4>
+
+                        <p>St. Joseph's Institute of Technology, Chennai</p>
+
+                        <p class="achievement">
+                            First Year Branch Topper – 9.06 CGPA
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-item glass-card">
+
+                        <span class="timeline-date">2023 – 2025</span>
+
+                        <h3>Higher Secondary Education</h3>
+
+                        <h4>Asian Christian High School, Hosur</h4>
+
+                        <p>CBSE – Physics, Chemistry and Mathematics</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EXPERIENCE SECTION ================= -->
+
+        <section class="experience section" id="experience">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Where I've Learned</p>
+                    <h2>My <span>Experience</span></h2>
+                </div>
+
+                <div class="experience-grid">
+
+                    <!-- JRM Infotech -->
+
+                    <article class="experience-card glass-card">
+
+                        <span class="experience-date">
+                            Dec 2026 – Jan 2027
+                        </span>
+
+                        <h3>Java Full Stack Developer Intern</h3>
+
+                        <h4>JRM Infotech</h4>
+
+                        <p>
+                            Currently undertaking an internship focused on
+                            Java Full Stack Development, gaining practical
+                            industry exposure and learning through hands-on work.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Yuva Internship -->
+
+                    <article class="experience-card glass-card">
+
+                        <span class="experience-date">
+                            Oct 2026 - Dec 2026
+                        </span>
+
+                        <h3>Machine Learning Intern</h3>
+
+                        <h4>Yuva Internship</h4>
+
+                        <p>
+                            Worked on machine learning internship tasks
+                            involving data preprocessing, supervised and
+                            unsupervised learning, model evaluation, and
+                            a FastAPI-based capstone application.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Aptitude Guru Hem -->
+
+                    <article class="experience-card glass-card">
+
+                        <span class="experience-date">
+                            June 2026 - July 2026
+                        </span>
+
+                        <h3>Cloud Engineer Intern</h3>
+
+                        <h4>Aptitude Guru Hem</h4>
+
+                        <p>
+                            Gained hands-on exposure to AWS cloud services,
+                            infrastructure, networking, and deployment.
+                        </p>
+
+                        <p class="achievement">
+                            Best Performer Recognition
+                        </p>
+
+                    </article>
+
+
+                    <!-- Judah Code Technologies -->
+
+                    <article class="experience-card glass-card">
+
+                        <span class="experience-date">
+                            Dec 2025 – Jan 2026
+                        </span>
+
+                        <h3>Full Stack Development Intern</h3>
+
+                        <h4>Judah Code Technologies</h4>
+
+                        <p>
+                            Gained practical exposure to Python programming,
+                            object-oriented concepts, frontend development,
+                            and SQL databases.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section class="projects section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Things I've Built</p>
+                    <h2>Featured <span>Projects</span></h2>
+                </div>
+
+                <div class="project-filters">
+
+                    <button
+                        type="button"
+                        class="filter-btn active"
+                        data-filter="all"
+                        aria-pressed="true">
+
+                        All
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="filter-btn"
+                        data-filter="web"
+                        aria-pressed="false">
+
+                        Web Development
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="filter-btn"
+                        data-filter="software"
+                        aria-pressed="false">
+
+                        Software
+
+                    </button>
+
+                </div>
+
+
+                <div class="projects-grid">
+
+                    <!-- StudyFlow -->
+
+                    <article class="project-card glass-card" data-category="web">
+
+                        <div class="project-image project-placeholder">
+                            <span>StudyFlow</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>StudyFlow</h3>
+
+                            <p>
+                                A student productivity and study planner
+                                designed to organize tasks, manage study
+                                sessions, and improve daily productivity.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a href="#contact" class="project-link">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                Project Details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SharePlate -->
+
+                    <article class="project-card glass-card" data-category="web">
+
+                        <div class="project-image project-placeholder">
+                            <span>SharePlate</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>SharePlate</h3>
+
+                            <p>
+                                A surplus food redistribution initiative
+                                designed to connect available food resources
+                                with people who need them.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>Vite</span>
+                                <span>Leaflet.js</span>
+                                <span>Chart.js</span>
+                            </div>
+
+                            <a href="https://github.com/harshini-yuvaraj01/SHARE_PLATE"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                View on GitHub →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Job Application Tracker -->
+
+                    <article class="project-card glass-card" data-category="software">
+
+                        <div class="project-image project-placeholder">
+                            <span>Job Tracker</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Job Application Tracker</h3>
+
+                            <p>
+                                A collaborative project designed to help
+                                users organize job applications and explore
+                                features such as resume analysis and
+                                skill-gap insights.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <a href="https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                View on GitHub →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Hazard-Based Red Zones -->
+
+                    <article class="project-card glass-card" data-category="web">
+
+                        <div class="project-image project-placeholder">
+                            <span>Hazard-Based Red Zones</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Hazard-Based Red Zones</h3>
+
+                            <p>
+                                A web development project focused on
+                                representing hazard-based red zones through
+                                an interactive interface.
+                                This was a collaborative project that involved
+                                working with a team to implement features
+                                and functionalities.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Vite</span>
+                            </div>
+
+                            <a href="#contact" class="project-link">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                Project Details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CERTIFICATIONS SECTION ================= -->
+
+        <section class="certifications section" id="certifications">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Learning Never Stops</p>
+                    <h2>Certifications & <span>Learning</span></h2>
+                </div>
+
+                <div class="certifications-grid">
+
+                    <div class="certification-card glass-card">
+                        <h3>Database Management Systems</h3>
+                        <p>NPTEL – IIT Kharagpur</p>
+                        <span>2026</span>
+                    </div>
+
+                    <div class="certification-card glass-card">
+                        <h3>AI Fundamentals</h3>
+                        <p>IBM</p>
+                    </div>
+
+                    <div class="certification-card glass-card">
+                        <h3>Front-End Developer</h3>
+                        <p>Infosys Springboard</p>
+                    </div>
+
+                    <div class="certification-card glass-card">
+                        <h3>Python Essentials 1</h3>
+                        <p>Cisco Networking Academy</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ACHIEVEMENTS SECTION ================= -->
+
+        <section class="achievements section" id="achievements">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Milestones</p>
+                    <h2>Achievements & <span>Activities</span></h2>
+                </div>
+
+                <div class="achievements-grid">
+
+                    <div class="achievement-card glass-card">
+                        <h3>Academic Excellence</h3>
+                        <p>
+                            Recognized as the CSE (AI & ML) branch topper
+                            in the first year with a 9.06 CGPA.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <h3>Cloud Internship Recognition</h3>
+                        <p>
+                            Received Best Performer recognition during
+                            the Cloud Internship at Aptitude Guru Hem.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <h3>Technical Hackathons</h3>
+                        <p>
+                            Participated in collaborative hackathon
+                            experiences focused on exploring technology
+                            and solving real-world problems.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section class="skills section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">What I Work With</p>
+                    <h2>Technical <span>Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card glass-card">
+                        <h3>Programming Languages</h3>
+
+                        <div class="skill-list">
+                            <span>Python</span>
+                            <span>Java</span>
+                            <span>C</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card glass-card">
+                        <h3>Web Development</h3>
+
+                        <div class="skill-list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>React</span>
+                            <span>Vite</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card glass-card">
+                        <h3>Cloud & Tools</h3>
+
+                        <div class="skill-list">
+                            <span>AWS</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card glass-card">
+                        <h3>Database & Core Concepts</h3>
+
+                        <div class="skill-list">
+                            <span>SQL</span>
+                            <span>MongoDB</span>
+                            <span>Data Structures</span>
+                            <span>OOP</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-subtitle">Have Something in Mind?</p>
+                    <h2>Let's <span>Connect</span></h2>
+                </div>
+
+                <div class="contact-content glass-card">
+
+                    <p>
+                        I'm always open to connecting with people,
+                        exploring opportunities, collaborating on projects,
+                        and learning something new.
+                    </p>
+
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshini01yuvaraj@gmail.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary">
+
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        Say Hello
+
+                    </a>
+
+                    <div class="contact-links">
+
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshini01yuvaraj@gmail.com"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                            Email
+
+                        </a>
+
+                        <a href="https://github.com/harshini-yuvaraj01"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            GitHub
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/harshini-yuvaraj-1a13a636b/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            LinkedIn
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                Designed & Built by <span>Harshini Y</span>
+            </p>
+
+            <p class="copyright">
+                &copy; <span id="current-year">2026</span>
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
