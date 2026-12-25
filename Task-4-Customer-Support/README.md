@@ -2,19 +2,21 @@
 
 A responsive and interactive customer support dashboard developed using **React.js**. HelpDesk provides a centralized platform to create, track, manage, and resolve customer support requests efficiently.
 
+
 ## 📸 Screenshots
 
 ### Dashboard
-![alt text](image.png)
+![Dashboard](screenshots/image.png)
 
 ### All Tickets
-![alt text](image-1.png)
+![All Tickets](screenshots/image-1.png)
 
 ### Create Ticket
-![alt text](image-2.png)
+![Create Ticket](screenshots/image-2.png)
 
 ### Ticket Details
-![alt text](image-3.png)
+![Ticket Details](screenshots/image-3.png)
+
 
 ## ✨ Features
 
